@@ -1,4 +1,4 @@
-P# rivacy Policy for iMath
+## Privacy Policy for iMath
 
 At iMath, we respect and protect the privacy of our users. This Privacy Policy explains how we handle user information when you use our iMath app.
 
