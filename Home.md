@@ -11,3 +11,6 @@ Math Games: iMath offers Sudoku and Match Card games, as well as the 24 Points g
 iMath supports many question types, including multiple-choice questions, fill-in-the-blank questions, comparison questions, find-the-largest questions, and find-the-smallest questions.
 
 After completing certain exercises, you can achieve specific achievements.
+
+## Download:
+https://apps.apple.com/us/app/imath-practice-and-excel/id1506925872?uo=4
